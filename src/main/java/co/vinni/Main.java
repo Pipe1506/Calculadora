@@ -11,5 +11,8 @@ public class Main {
         long resultado = oper.sumar("2","2");
         System.out.println(resultado);
 
+        long resultado2 = oper.multiplicar("2","2");
+        System.out.println(resultado2);
+
     }
 }
